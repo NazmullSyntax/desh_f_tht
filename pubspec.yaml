@@ -1,0 +1,44 @@
+name: desh_explorer
+description: Ultimate Bangladesh Travel Guide - Explore 64 Districts with Smart Planning
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Design
+  google_fonts: ^6.1.0
+  flutter_rating_bar: ^4.0.1
+  cupertino_icons: ^1.0.6
+  
+  # Storage & State Management
+  shared_preferences: ^2.2.2
+  
+  # Navigation & Maps Integration
+  url_launcher: ^6.2.1
+  
+  # Animations
+  flutter_staggered_animations: ^1.1.0
+  smooth_page_indicator: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # No assets needed - using emojis and gradients only!
+  # The app works completely without any image files
+  
+  # Optional: If you want to add custom fonts or icons later
+  # fonts:
+  #   - family: CustomIcons
+  #     fonts:
+  #       - asset: assets/fonts/custom_icons.ttf
